@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Neo-Brutalist Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="app">
+            <div class="topbar">
+                <h1>STACK//CALC</h1>
+                <button id="themeToggle">🌙</button>
+            </div>
+            <div class="mode-toggle">
+                <button class="mode-btn active" data-mode="standard">STANDARD</button>
+                <button class="mode-btn" data-mode="programmer">PROGRAMMER</button>
+            </div>
+            <div class="display-panel">
+                <div class="expression" id="expression">&nbsp;</div>
+                <div class="result" id="result">0</div>
+            </div>
+            <div class="keypad" id="standardKeypad">
+                <button data-action="clear">AC</button>
+                <button data-action="op" data-value="/">/</button>
+                <button data-action="op" data-value="*">*</button>
+                <button data-action="op" data-value="-">-</button>
+                <button data-action="digit" data-value="7">7</button>
+                <button data-action="digit" data-value="8">8</button>
+                <button data-action="digit" data-value="9">9</button>
+                <button data-action="op" data-value="+">+</button>
+                <button data-action="digit" data-value="4">4</button>
+                <button data-action="digit" data-value="5">5</button>
+                <button data-action="digit" data-value="6">6</button>
+                <button data-action="equals">=</button>
+                <button data-action="digit" data-value="1">1</button>
+                <button data-action="digit" data-value="2">2</button>
+                <button data-action="digit" data-value="3">3</button>
+                <button data-action="del">DEL</button>
+                <button data-action="digit" data-value="0">0</button>
+                <button data-action="decimal">.</button>
+            </div>
+            <div class="base-tabs" id="baseTabs" style="display:none;">
+               <button class="base-tab" data-base="HEX">HEX</button>
+               <button class="base-tab active" data-base="DEC">DEC</button>
+               <button class="base-tab" data-base="BIN">BIN</button>
+            </div>
+            <div class="keypad hidden" id="programmerKeypad">
+                <button data-action="p-clear">AC</button>
+                <button data-action="p-del">DEL</button>
+                <button data-action="p-op" data-value="AND">AND</button>
+                <button data-action="p-op" data-value="OR">OR</button>
+
+                <button data-action="p-digit" data-value="A">A</button>
+                <button data-action="p-digit" data-value="B">B</button>
+                <button data-action="p-digit" data-value="C">C</button>
+                <button data-action="p-op" data-value="XOR">XOR</button>
+
+                <button data-action="p-digit" data-value="D">D</button>
+                <button data-action="p-digit" data-value="E">E</button>
+                <button data-action="p-digit" data-value="F">F</button>
+                <button data-action="p-not">NOT</button>
+
+                <button data-action="p-digit" data-value="7">7</button>
+                <button data-action="p-digit" data-value="8">8</button>
+                <button data-action="p-digit" data-value="9">9</button>
+                <button data-action="p-op" data-value="÷">÷</button>
+
+                <button data-action="p-digit" data-value="4">4</button>
+                <button data-action="p-digit" data-value="5">5</button>
+                <button data-action="p-digit" data-value="6">6</button>
+                <button data-action="p-op" data-value="×">×</button>
+
+                <button data-action="p-digit" data-value="1">1</button>
+                <button data-action="p-digit" data-value="2">2</button>
+                <button data-action="p-digit" data-value="3">3</button>
+                <button data-action="p-op" data-value="-">-</button>
+
+                <button data-action="p-digit" data-value="0">0</button>
+                <button data-action="p-op" data-value="+">+</button>
+                <button data-action="p-equals">=</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>    

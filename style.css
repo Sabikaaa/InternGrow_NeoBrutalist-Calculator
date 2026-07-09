@@ -1,0 +1,136 @@
+:root{
+  --bg: #F2F2ED;
+  --surface: #FFF4E0;
+  --ink: #101010;
+  --blue: #1C3BFF;
+  --yellow: #FFD100;
+  --border-w: 3px;
+}
+
+[data-theme="dark"]{
+  --bg: #0E0E10;
+  --surface: #17171A;
+  --ink: #F2F2ED;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin:0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: sans-serif;
+  display:flex;
+  justify-content:center;
+  padding: 40px 16px;
+}
+
+.app{
+  width: 100%;
+  max-width: 400px;
+  background: var(--surface);
+  border: var(--border-w) solid var(--ink);
+  box-shadow: 6px 6px 0 var(--blue), 12px 12px 0 var(--yellow);
+  padding: 20px;
+}
+
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:16px;
+}
+
+.mode-toggle{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px;
+  margin-bottom:14px;
+}
+
+.mode-btn{
+  padding:10px;
+  border: var(--border-w) solid var(--ink);
+  background: var(--surface);
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.mode-btn.active{
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.display-panel{
+  border: var(--border-w) solid var(--ink);
+  background: var(--ink);
+  color: var(--surface);
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.result{
+  font-size: 32px;
+  font-weight:bold;
+  text-align:right;
+}
+
+.keypad{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.keypad button{
+  padding: 14px 0;
+  border: var(--border-w) solid var(--ink);
+  background: var(--surface);
+  font-weight:bold;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.keypad button:active{
+  box-shadow:none;
+  transform: translate(3px,3px);
+}
+
+.hidden { display: none; }
+
+.keypad button.disabled{
+  opacity: 0.35;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.keypad button.disabled:active{
+  transform: none;
+}
+
+.base-tabs{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:8px;
+  margin-bottom:14px;
+}
+
+.base-tab{
+  padding:10px;
+  border: var(--border-w) solid var(--ink);
+  background: var(--surface);
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.base-tab.active{
+  background: var(--blue);
+  color: #fff;
+}
+
+#themeToggle{
+  border: var(--border-w) solid var(--ink);
+  background: var(--yellow);
+  padding: 8px 12px;
+  cursor:pointer;
+  font-size:16px;
+}
